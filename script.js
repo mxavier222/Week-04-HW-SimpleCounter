@@ -19,7 +19,7 @@
         counterDisplay.textContent = count;
       }
     }
-// Reset function
+
     function reset() {
       count = 0;
       counterDisplay.textContent = count;
